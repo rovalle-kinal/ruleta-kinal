@@ -1967,10 +1967,10 @@
           ctx.font = `600 ${Math.round(cssSize * 0.04)}px Rubik, sans-serif`;
           ctx.textAlign = 'center';
           ctx.textBaseline = 'middle';
-          ctx.fillText('Agrega participantes', cx, cy - 12);
+          ctx.fillText('Agrega participantes', cx, cy + cssSize * 0.165);
           ctx.fillStyle = '#FDB500';
           ctx.font = `500 ${Math.round(cssSize * 0.03)}px Rubik, sans-serif`;
-          ctx.fillText('en el panel derecho →', cx, cy + 16);
+          ctx.fillText('en el panel derecho →', cx, cy + cssSize * 0.225);
         } else if (entries.length === 1) {
           const fill = palette[0];
           ctx.beginPath();
